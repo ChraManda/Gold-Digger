@@ -1,0 +1,20 @@
+{
+  "dependencies": {
+    "node": "^20.19.6",
+    "sanitize-html": "^2.17.0"
+  },
+  "name": "gold_digger",
+  "version": "1.0.0",
+  "description": "an app where people can trade gold",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "gold"
+  ],
+  "author": "Chradoreng Manda",
+  "license": "ISC"
+}
